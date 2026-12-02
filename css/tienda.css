@@ -1,0 +1,77 @@
+/* Estilos compartidos de carrito, modales, formularios y avisos (todas las páginas) */
+:root{--negro:#111;--verde:#baff29;--lime:#baff29;--card:#242424;--black:#0d0d0d}
+html{scroll-behavior:smooth}
+body{background:#111;color:#fff}
+.bi{vertical-align:-.125em}
+.btn-lime{background:var(--lime);color:#111;border:0;font-weight:700;padding:11px 22px}
+.btn-lime:hover,.btn-lime:focus{background:#a5e91e;color:#111}
+.btn-lime:disabled{opacity:.5}
+.btn-verde{cursor:pointer}
+.navbar .btn-lime{padding:8px 16px}
+#badge-carrito,.badge-carrito{background:#111;color:var(--lime);border-radius:50rem;padding:.1rem .5rem;margin-left:.25rem;font-size:.8rem}
+.nav-link{transition:color .2s}
+.nav-link.active{color:var(--lime) !important}
+
+/* Formularios en tema oscuro (en todas las páginas) */
+.form-control,.form-select{background:#303030;border:1px solid #555;color:#fff;padding:12px}
+.form-control:focus,.form-select:focus{background:#303030;color:#fff;border-color:var(--lime);box-shadow:0 0 0 .2rem #baff2933}
+.form-control::placeholder{color:#bbb}
+.form-select option{background:#303030;color:#fff}
+.was-validated .form-control:valid,.was-validated .form-select:valid{border-color:#555;background-image:none}
+
+/* Modales oscuros */
+.modal-content{background:#242424;color:#fff;border:1px solid #444}
+.modal-header,.modal-footer{border-color:#444}
+.btn-close{filter:invert(1)}
+
+/* Lista del carrito */
+.item-carrito{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid #3a3a3a}
+.item-carrito:last-child{border-bottom:0}
+.item-carrito img{width:72px;height:72px;object-fit:cover;border-radius:10px;flex:none}
+.item-carrito .info{flex:1;min-width:0}
+.item-carrito .nombre{font-weight:700;line-height:1.2}
+.item-carrito .sub{color:#aaa;font-size:.85rem}
+.item-carrito .precio-linea{font-weight:800;color:var(--lime);min-width:70px;text-align:right}
+.cantidad{display:inline-flex;align-items:center;border:1px solid #555;border-radius:50rem;overflow:hidden}
+.cantidad button{background:transparent;border:0;color:#fff;width:32px;height:32px;line-height:1}
+.cantidad button:hover{background:#3a3a3a}
+.cantidad span{min-width:28px;text-align:center;font-weight:700}
+.btn-quitar{background:transparent;border:0;color:#ff6b6b;font-size:1.1rem;padding:6px}
+.btn-quitar:hover{color:#ff3b3b}
+.carrito-vacio{text-align:center;color:#aaa;padding:32px 0}
+.carrito-vacio i{font-size:3rem;display:block;margin-bottom:8px}
+@media (max-width:575.98px){
+  .item-carrito{flex-wrap:wrap}
+  .item-carrito .precio-linea{margin-left:86px;text-align:left}
+}
+
+/* Aviso flotante */
+.aviso-tienda{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);background:var(--lime);color:#111;font-weight:700;padding:12px 20px;border-radius:50rem;box-shadow:0 8px 24px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:all .3s;z-index:3000;max-width:92vw;text-align:center}
+.aviso-tienda.on{opacity:1;transform:translate(-50%,0)}
+
+/* WhatsApp flotante y redes */
+.whatsapp-flotante{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;font-size:30px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.4);z-index:1030;text-decoration:none;transition:transform .3s}
+.whatsapp-flotante:hover{transform:scale(1.1);color:#fff}
+.redes-pie a{display:inline-flex;width:42px;height:42px;border:1px solid #555;border-radius:50%;align-items:center;justify-content:center;margin:0 4px;color:var(--lime);text-decoration:none;font-size:1.15rem;transition:all .25s}
+.redes-pie a:hover{background:var(--lime);color:#111;border-color:var(--lime)}
+footer .pie-links a{color:#aaa;text-decoration:none;margin:0 8px;font-size:.9rem}
+footer .pie-links a:hover{color:var(--lime)}
+
+/* Piezas de las páginas */
+.categoria{cursor:pointer}
+.categoria h3,.categoria h4{position:absolute;bottom:20px;left:20px;font-weight:900;z-index:1;margin:0}
+.beneficio .icono i{font-size:2.4rem;color:var(--lime)}
+.contact-card p i{color:var(--lime);margin-right:6px}
+.contact-card a.enlace{color:#fff;text-decoration:none}
+.contact-card a.enlace:hover{color:var(--lime)}
+.product-card img,.offer-card img,.producto-card img{object-fit:cover}
+#respuesta .alert{margin-bottom:0}
+header.container nav,header nav{text-align:left}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:28px}
+.filtros button{background:transparent;border:1px solid #555;color:#fff;border-radius:50rem;padding:8px 18px;font-weight:600;transition:all .2s}
+.filtros button:hover{border-color:var(--lime);color:var(--lime)}
+.filtros button.activo{background:var(--lime);border-color:var(--lime);color:#111}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;animation:none !important;scroll-behavior:auto !important}}
+.producto-card .precio{text-decoration:none}
+.categoria:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+#ijgj9ze{float:none !important;margin:0 auto 1rem;text-align:center}.hero-content{text-align:center}
